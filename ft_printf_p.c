@@ -1,13 +1,10 @@
-#include <stdio.h>
+#include "ftprintf.h"
 
-int	ft_printf_p(void *p, char c)
+int	ft_printf_p(void *p)
 {
+	int	len;
 
-}
-int main() 
-{
-    int i=85;
-
-    printf("%p",i);
-
+	write(1, "0x", 2);
+	len = ft_printf_xl((unsigned long)p, 'x');
+	return (len + 2);
 }
