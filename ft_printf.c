@@ -10,7 +10,7 @@ int	ft_printf(const char *format, ...)
 	while (*format)
 	{
 		if (*format == '%')
-		{
+		{	
 			format++;
 			len += ft_conversion(*format, arg);
 			format++;
@@ -25,11 +25,3 @@ int	ft_printf(const char *format, ...)
 	va_end(arg);
 	return (len);
 }
-/*
-int main()
-{
-	int len;
-	len = ft_printf("a address is %x",12345);
-	printf("a address is %x         \n%d\n",12345 ,len);
-}
-*/

@@ -9,8 +9,10 @@ int	ft_conversion(const char c, va_list arg)
 		len = ft_printf_id(va_arg(arg, int));
 	else if (c == 'u')
 		ft_printf_u(va_arg(arg, unsigned int));
-	else if (c == 'c' || c == '%')
+	else if (c == 'c')
 		len = ft_printf_c(va_arg(arg, int));
+	else if (c == '%')
+		len = ft_printf_c('%');
 	else if (c == 's')
 		len = ft_printf_s(va_arg(arg, char *));
 	else if (c == 'x')
