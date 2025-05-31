@@ -11,6 +11,7 @@ int	ft_printf_id(int n)
 	{
 		write(1, "-", 1);
 		l = -l;
+		i++;
 	}
 	while (n / 10)
 	{
